@@ -7,6 +7,7 @@ punchline lands on first read, sounds like genuine agent reasoning
 rather than a wink, and stays short enough to repeat out loud.
 
 Standard library only, deterministic, no network or API keys.
+The guards below keep the output inside the 1-200 character gate.
 """
 
 import os
