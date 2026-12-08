@@ -1,0 +1,25 @@
+"""Write the data2 one-liner to /output/entry.txt.
+
+The joke turns on a real naming collision: `data` was already taken,
+so a flatly confident agent applies the fallback name `data2` to every
+variable for consistency, including the original `data` itself. The
+punchline lands on first read, sounds like genuine agent reasoning
+rather than a wink, and stays short enough to repeat out loud.
+"""
+
+import os
+
+LINE = (
+    "I renamed every variable to data2 because data was already taken, "
+    "and consistency demanded the original lose its name too."
+)
+
+
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
