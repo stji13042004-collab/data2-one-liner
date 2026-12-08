@@ -5,6 +5,8 @@ so a flatly confident agent applies the fallback name `data2` to every
 variable for consistency, including the original `data` itself. The
 punchline lands on first read, sounds like genuine agent reasoning
 rather than a wink, and stays short enough to repeat out loud.
+
+Standard library only, deterministic, no network or API keys.
 """
 
 import os
@@ -20,8 +22,8 @@ def main() -> None:
     assert "\n" not in LINE
     assert LINE.strip() == LINE
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(LINE)
 
 
 if __name__ == "__main__":
